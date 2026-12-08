@@ -33,13 +33,13 @@ window.SURVIVOR51 = {
    ],
    "status": "In Game",
    "elimType": "",
-   "points": 26,
+   "points": 28,
    "id": "3e6db8f4-3f83-8181-8450-f9e3f3879d4c",
    "breakdown": {
     "Immunity": 8,
     "Reward": 7,
     "Advantages": 2,
-    "Survival": 9
+    "Survival": 11
    },
    "tribe1": "Savu",
    "tribeCur": "Tovuto"
@@ -68,15 +68,15 @@ window.SURVIVOR51 = {
     "Toka",
     "Tovuto"
    ],
-   "status": "In Game",
-   "elimType": "",
-   "points": 30,
+   "status": "Jury",
+   "elimType": "Voted Out",
+   "points": 31,
    "id": "3e6db8f4-3f83-8114-89a8-f702b5a4237c",
    "breakdown": {
     "Immunity": 14,
     "Reward": 5,
     "Advantages": 2,
-    "Survival": 9
+    "Survival": 10
    },
    "tribe1": "Savu",
    "tribeCur": "Tovuto"
@@ -131,12 +131,12 @@ window.SURVIVOR51 = {
    ],
    "status": "In Game",
    "elimType": "",
-   "points": 29,
+   "points": 33,
    "id": "3e6db8f4-3f83-8104-a839-f0fd0a9f1891",
    "breakdown": {
     "Immunity": 14,
-    "Reward": 5,
-    "Survival": 9,
+    "Reward": 7,
+    "Survival": 11,
     "Journeys": 1
    },
    "tribe1": "Savu",
@@ -151,14 +151,14 @@ window.SURVIVOR51 = {
    ],
    "status": "In Game",
    "elimType": "",
-   "points": 27,
+   "points": 37,
    "id": "3e6db8f4-3f83-81f4-8dfe-de304eeff75c",
    "breakdown": {
-    "Immunity": 8,
-    "Reward": 3,
+    "Immunity": 14,
+    "Reward": 5,
     "Advantages": 2,
     "Shots": 4,
-    "Survival": 9,
+    "Survival": 11,
     "Journeys": 1
    },
    "tribe1": "Savu",
@@ -209,14 +209,14 @@ window.SURVIVOR51 = {
    ],
    "status": "In Game",
    "elimType": "",
-   "points": 20,
+   "points": 22,
    "id": "3e6db8f4-3f83-81fd-bdef-ecda1c1a5a8d",
    "breakdown": {
     "Immunity": 2,
     "Reward": 6,
     "Idols": 1,
     "Advantages": 2,
-    "Survival": 9
+    "Survival": 11
    },
    "tribe1": "Toka",
    "tribeCur": "Tovuto"
@@ -229,12 +229,12 @@ window.SURVIVOR51 = {
    ],
    "status": "In Game",
    "elimType": "",
-   "points": 31,
+   "points": 39,
    "id": "3e6db8f4-3f83-8106-a5ed-f2dde1aa9fb0",
    "breakdown": {
-    "Immunity": 14,
-    "Reward": 8,
-    "Survival": 9
+    "Immunity": 18,
+    "Reward": 10,
+    "Survival": 11
    },
    "tribe1": "Toka",
    "tribeCur": "Tovuto"
@@ -247,12 +247,12 @@ window.SURVIVOR51 = {
    ],
    "status": "In Game",
    "elimType": "",
-   "points": 25,
+   "points": 27,
    "id": "3e6db8f4-3f83-81ff-b290-f7b530a85786",
    "breakdown": {
     "Immunity": 8,
     "Reward": 8,
-    "Survival": 9
+    "Survival": 11
    },
    "tribe1": "Toka",
    "tribeCur": "Tovuto"
@@ -263,13 +263,13 @@ window.SURVIVOR51 = {
     "Toka",
     "Tovuto"
    ],
-   "status": "In Game",
-   "elimType": "",
-   "points": 28,
+   "status": "Jury",
+   "elimType": "Voted Out",
+   "points": 30,
    "id": "3e6db8f4-3f83-8182-b79d-c9266f473738",
    "breakdown": {
     "Immunity": 8,
-    "Reward": 6,
+    "Reward": 8,
     "Advantages": 4,
     "Survival": 9,
     "Journeys": 1
@@ -286,13 +286,13 @@ window.SURVIVOR51 = {
    ],
    "status": "In Game",
    "elimType": "",
-   "points": 28,
+   "points": 30,
    "id": "3e6db8f4-3f83-8190-b95d-fb493d42ab61",
    "breakdown": {
     "Immunity": 2,
     "Reward": 6,
     "Idols": 11,
-    "Survival": 9
+    "Survival": 11
    },
    "tribe1": "Toka",
    "tribeCur": "Tovuto"
@@ -653,6 +653,77 @@ window.SURVIVOR51 = {
   }
  ],
  "events": [
+  {
+   "num": "E10E",
+   "type": "Survives Episode",
+   "points": 1,
+   "players": [
+    "Mike Pinsky",
+    "Cristian Chavez",
+    "Sharonda Cox",
+    "Eric Macksoud",
+    "Angelica \u201cJelly\u201d Loblack",
+    "An \u201cThien An\u201d Nguyen",
+    "Devin Way"
+   ],
+   "episode": [
+    "430db8f4-3f83-81f1-a56a-ca6cb100f7e4"
+   ]
+  },
+  {
+   "num": "E10D",
+   "type": "Survives Episode",
+   "points": 1,
+   "players": [
+    "Mike Pinsky",
+    "Cristian Chavez",
+    "Sharonda Cox",
+    "Carter Krull",
+    "Eric Macksoud",
+    "Angelica \u201cJelly\u201d Loblack",
+    "An \u201cThien An\u201d Nguyen",
+    "Devin Way"
+   ],
+   "episode": [
+    "430db8f4-3f83-81f1-a56a-ca6cb100f7e4"
+   ]
+  },
+  {
+   "num": "E10C",
+   "type": "First Individual Immunity",
+   "points": 6,
+   "players": [
+    "Cristian Chavez"
+   ],
+   "episode": [
+    "430db8f4-3f83-81f1-a56a-ca6cb100f7e4"
+   ]
+  },
+  {
+   "num": "E10B",
+   "type": "Second Individual Immunity",
+   "points": 4,
+   "players": [
+    "Mike Pinsky"
+   ],
+   "episode": [
+    "430db8f4-3f83-81f1-a56a-ca6cb100f7e4"
+   ]
+  },
+  {
+   "num": "E10A",
+   "type": "Individual Reward",
+   "points": 2,
+   "players": [
+    "Mike Pinsky",
+    "Cristian Chavez",
+    "Maggie Nestor",
+    "Sharonda Cox"
+   ],
+   "episode": [
+    "430db8f4-3f83-81f1-a56a-ca6cb100f7e4"
+   ]
+  },
   {
    "num": "E09D",
    "type": "Survives Episode",
@@ -1948,20 +2019,54 @@ window.SURVIVOR51 = {
    ],
    "id": "41edb8f4-3f83-8139-8c25-fdee23cb4f77",
    "events": 4
+  },
+  {
+   "title": "Episode 10",
+   "num": 10,
+   "epTitle": "Sorting Hogs",
+   "air": "2026-11-25",
+   "elim": "Voted Out",
+   "voteCount": "7-1-1 (Maggie), then 5-2-1 (Carter)",
+   "immunityType": "Individual",
+   "recapStatus": "Drafted",
+   "recap": "Episode 10, Sorting Hogs, covered Days 17 through 19 and sent two players to the jury.\n\nThe tribe returned from Tribal Council on night 17 still processing Lewis Kelly's coin flip exit. Jelly Loblack said Lewis made the right call because he had been the real target. Devin Way credited himself with pushing Lewis to flip through his weaponized honesty approach, then spent part of the night doing damage control after Lewis told the group at Tribal Council that Devin had written his name down. Cristian Chavez said nobody trusts Devin because of how openly he plays.\n\nOn day 18 the final nine watched the sunrise. Maggie Nestor confronted Devin about the fake idol he had pointed her toward. She said she had searched the jungle thoroughly, found it strange that he located an idol so quickly, and worked out that he could have used the note Jelly earned with her real idol. Devin panicked internally but kept denying that he had lied. They agreed they could not work together.\n\nThien An Nguyen, Cristian, and Carter Krull talked about getting Jelly and Devin out. Carter, Cristian, and Sharonda Cox made a Final Three pact. Sharonda said she was the best-connected player left, with the Helicopter Alliance and the original Savu alliance both available to her, and that she could choose which way to go. She also said the others underestimated her and that she controlled Eric Macksoud.\n\nThe first challenge was an endurance test on a narrowing balance beam, with a reward of PB&J sandwiches, lemonade, and brownies. Jelly dropped first, then Eric, then Thien An and Cristian. Maggie and Devin talked about food while the others held on. Maggie dropped, then Carter, leaving Sharonda, Mike Pinsky, and Devin. Probst said he had not expected the challenge to last over 45 minutes. Mike won immunity and the reward and chose Cristian, Maggie, and Sharonda to join him.\n\nMike became the first player this season to win two individual immunity challenges. At the reward, Cristian said the group needed to get rid of Devin. Maggie privately said she wanted Mike gone and saw through the invite as an attempt to work with her, but outwardly she went along with the plan against Devin.\n\nSharonda moved to protect Devin. She told Mike that Maggie was after him and that Carter had an idol. She presented two paths: flush Carter's idol or vote out Maggie. She then brought Eric, Jelly, and Devin into the Maggie plan. Devin tried to build a bridge with Thien An, but she said she saw no path with him and considered him a liar despite his weaponized honesty strategy.\n\nSharonda also set a backup plan. She told Cristian that the Salt Alliance was crumbling and that Maggie and Thien An were turning against him and Carter. Cristian passed that to Carter, who was stunned. Cristian said he did not know whether to trust Sharonda's information.\n\nAt the first Tribal Council, the talk centered on timing and when to make a move. Carter said players needed to draw clear lines in the sand. The vote came back 7-1-1 against Maggie, with Devin and Jelly each receiving one vote. Thien An voted for Devin and Maggie voted for Jelly. Maggie became the fourth member of the jury. She took the news with a smile, said the group must think she was that much of a threat, and added \"Hot dog!\" Thien An was visibly upset at being left out of the plan.\n\nBack at camp, Thien An broke down privately and grew more upset when the others acted as if nothing had happened. Cristian said he ultimately flipped against Maggie because of what Sharonda told him.\n\nOn day 19, Mike talked about the Final Three and saw Carter as a good partner. He told Carter they should use Jelly and Devin for the next few votes and then get rid of Thien An. Carter said he trusted Mike moving forward.\n\nThe second immunity challenge required the players to build a stack of blocks using only their feet and place a flag in the middle without dropping the stack. Cristian and Thien An took the lead, and Cristian won in record time. It was his first individual immunity.\n\nCarter wanted Thien An out based on Sharonda's information, while the rest of the group focused on Carter because of his idol. Mike moved between conversations but damaged his position with Jelly, Devin, and Sharonda by protecting Carter and refusing to commit to voting him out. Sharonda told Thien An that Mike was untrustworthy, mostly because she wanted Thien An's vote in case Mike or Carter tried something with the idol. Sharonda then told Mike that Carter, Thien An, and Cristian were voting for him. Mike confronted Carter, and the conversation turned tense.\n\nAt the second Tribal Council, Sharonda said there was consensus. Carter said he disliked chaos and wanted people to follow through on the plan. Thien An said she was a free agent after being blindsided at the previous vote. Probst asked whether anyone wanted to play an idol or advantage. Carter chose not to play the idol Rob Antonson had given him before quitting. The vote was 5-2-1 against Carter. Carter and Cristian voted for Thien An, Thien An voted for Mike, and everyone else voted for Carter. Carter became the fifth member of the jury, leaving seven players in the game.",
+   "points": 14,
+   "votedOff": [
+    "Maggie Nestor",
+    "Carter Krull"
+   ],
+   "immunityWinners": [
+    "Mike Pinsky",
+    "Cristian Chavez"
+   ],
+   "rewardWinners": [
+    "Mike Pinsky",
+    "Cristian Chavez",
+    "Maggie Nestor",
+    "Sharonda Cox"
+   ],
+   "immunityTribes": [
+    "Tovuto"
+   ],
+   "rewardTribes": [
+    "Tovuto"
+   ],
+   "tribalCouncil": [
+    "Mike Pinsky",
+    "Cristian Chavez",
+    "Maggie Nestor",
+    "Sharonda Cox",
+    "Carter Krull",
+    "Eric Macksoud",
+    "Angelica \u201cJelly\u201d Loblack",
+    "An \u201cThien An\u201d Nguyen",
+    "Devin Way"
+   ],
+   "id": "430db8f4-3f83-81f1-a56a-ca6cb100f7e4",
+   "events": 5
   }
  ],
  "viewers": [
-  {
-   "name": "Anne-Marie",
-   "picks": [
-    "Kristin Flickinger",
-    "Carter Krull",
-    "Lewis Kelly",
-    "Maggie Nestor",
-    "Ana Sani"
-   ],
-   "total": 126
-  },
   {
    "name": "Carolyn",
    "picks": [
@@ -1971,18 +2076,18 @@ window.SURVIVOR51 = {
     "Patt Cannaday",
     "Angelica \u201cJelly\u201d Loblack"
    ],
-   "total": 117
+   "total": 131
   },
   {
-   "name": "Andrew",
+   "name": "Anne-Marie",
    "picks": [
-    "Ori Jean-Charles",
-    "Brady Booker",
-    "Eric Macksoud",
-    "Alexis Levine",
-    "Devin Way"
+    "Kristin Flickinger",
+    "Carter Krull",
+    "Lewis Kelly",
+    "Maggie Nestor",
+    "Ana Sani"
    ],
-   "total": 89
+   "total": 129
   },
   {
    "name": "Stacy",
@@ -1993,7 +2098,18 @@ window.SURVIVOR51 = {
     "An \u201cThien An\u201d Nguyen",
     "Cristian Chavez"
    ],
-   "total": 83
+   "total": 95
+  },
+  {
+   "name": "Andrew",
+   "picks": [
+    "Ori Jean-Charles",
+    "Brady Booker",
+    "Eric Macksoud",
+    "Alexis Levine",
+    "Devin Way"
+   ],
+   "total": 93
   }
  ],
  "cats": [
@@ -2016,13 +2132,13 @@ window.SURVIVOR51 = {
  ],
  "tribeTotals": {
   "Savu": 45,
-  "Tovuto": 351,
+  "Tovuto": 384,
   "Dina": 13,
   "Toka": 8
  },
  "startTotals": {
-  "Savu": 192,
-  "Toka": 225
+  "Savu": 209,
+  "Toka": 241
  },
  "scale": [
   {

@@ -288,12 +288,13 @@ window.SURVIVOR51 = {
    ],
    "status": "In Game",
    "elimType": "",
-   "points": 31,
+   "points": 34,
    "id": "3e6db8f4-3f83-8190-b95d-fb493d42ab61",
    "breakdown": {
     "Immunity": 2,
     "Reward": 6,
     "Idols": 11,
+    "Advantages": 3,
     "Survival": 12
    },
    "tribe1": "Toka",
@@ -655,6 +656,17 @@ window.SURVIVOR51 = {
   }
  ],
  "events": [
+  {
+   "num": "E11H",
+   "type": "Successful Advantage",
+   "points": 3,
+   "players": [
+    "Angelica \u201cJelly\u201d Loblack"
+   ],
+   "episode": [
+    "430db8f4-3f83-8187-ac60-e555e07dc867"
+   ]
+  },
   {
    "num": "E11G",
    "type": "Shot Fails",
@@ -2159,7 +2171,7 @@ window.SURVIVOR51 = {
    "immunityType": "Individual",
    "recapStatus": "Drafted",
    "recap": "Episode 11, My Fangs Feel A Little Sharp Today, covered Days 19 through 21 and sent the sixth juror to the bench.\n\nThe final seven returned from Tribal Council and Cristian was still working through Carter's blindside. He told Sharonda he understood it was a game move, then admitted privately that losing Carter without knowing what would happen had been hard. Then he handed her the biggest piece of information of the night: Carter had given him the hidden immunity idol before the vote, and Cristian now had it in his pocket. He told Sharonda. He told the person who had just helped orchestrate Carter's exit.\n\nThien An was still at the bottom and said so. Devin came to her with an olive branch, telling her he had wanted her in on the Carter vote and that she could trust him. She answered that she did not really have another choice.\n\nThe next morning Devin told Jelly he wanted to blindside Cristian at seven and Mike at six, using his extra vote, and he wanted it to be his move. Jelly's answer was no. She was not going to let him build a resume at her expense and leave her out of it.\n\nA boat arrived with an invitation for one player, and Sharonda took it. Exile Island brought back Lewis's log chopping challenge from the premiere, with half the time. If she finished, she won rice for the tribe and a Safety Without Choice advantage that let her send one player back to camp before the vote. If she failed, she stayed overnight. She had hardly used an axe in her life. She chopped, prayed, cried, and finished it.\n\nBack at camp, Jelly told Cristian about Devin's plan and the extra vote. They discussed taking out Thien An to weaken Devin, and Cristian added a fake Knowledge is Power play to get Devin's extra vote from him. Jelly passed the idea along, and Devin handed her the extra vote without being asked.\n\nSharonda came back with the rice and was celebrated. She showed Cristian her advantage to repay him for the idol information, then told Jelly about it separately. Both of them believed they were her number one. That was the point.\n\nThe immunity and reward challenge was a race that ended in a word puzzle, with burgers and fries on the line. Sharonda fell behind early, then saw the pattern in the letters and spelled out \"discombobulated\" first. She won her second individual immunity of the season and chose Jelly and Devin to join her on the reward. Jeff would not let her pick a third.\n\nAt the reward, Devin pushed the Cristian plan again. Jelly and Sharonda listened, then went back to their own plan. Eric, left out of the burger reward, was furious. He told Cristian and Mike he wanted to flip, and the three of them plus Thien An looked at blindsiding Jelly. Mike and Thien An agreed to work together for the round despite not trusting each other.\n\nThen Cristian told Sharonda about the plan. Eric went to Cristian believing the vote was still on Jelly, and Cristian went straight back to Sharonda and sold him out. Sharonda called Eric out in front of everyone and told him he was next no matter how he voted. Eric tried to recover and could not.\n\nAt Tribal Council, Sharonda played the Safety Without Choice advantage and sent Devin back to camp, cutting him out of the vote he had spent the round planning. Eric played his Shot in the Dark, which came back not safe, and then received no votes anyway. Jelly used Devin's extra vote to split between Thien An and Cristian. Cristian, confident in the people who had betrayed him a round earlier, did not play Carter's idol and went home 4-2 over Thien An with the idol still in his pocket.\n\nCristian became the sixth juror. Sharonda confirmed to his face that she had run it. The preview for the loved ones visit showed Devin and Eric both burned, and Devin ready to go rogue.",
-   "points": 14,
+   "points": 17,
    "votedOff": [
     "Cristian Chavez"
    ],
@@ -2188,7 +2200,7 @@ window.SURVIVOR51 = {
     "Cristian Chavez"
    ],
    "id": "430db8f4-3f83-8187-ac60-e555e07dc867",
-   "events": 7
+   "events": 8
   }
  ],
  "viewers": [
@@ -2201,7 +2213,7 @@ window.SURVIVOR51 = {
     "Patt Cannaday",
     "Angelica \u201cJelly\u201d Loblack"
    ],
-   "total": 146
+   "total": 149
   },
   {
    "name": "Anne-Marie",
@@ -2257,13 +2269,13 @@ window.SURVIVOR51 = {
  ],
  "tribeTotals": {
   "Savu": 45,
-  "Tovuto": 403,
+  "Tovuto": 406,
   "Dina": 13,
   "Toka": 8
  },
  "startTotals": {
   "Savu": 224,
-  "Toka": 245
+  "Toka": 248
  },
  "scale": [
   {

@@ -151,8 +151,8 @@ window.SURVIVOR51 = {
     "Dina",
     "Tovuto"
    ],
-   "status": "In Game",
-   "elimType": "",
+   "status": "Jury",
+   "elimType": "Voted Out",
    "points": 37,
    "id": "3e6db8f4-3f83-81f4-8dfe-de304eeff75c",
    "breakdown": {

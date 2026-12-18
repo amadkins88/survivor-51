@@ -31,16 +31,17 @@ window.SURVIVOR51 = {
     "Dina",
     "Tovuto"
    ],
-   "status": "In Game",
+   "status": "Runner Up",
    "elimType": "",
-   "points": 30,
+   "points": 47,
    "id": "3e6db8f4-3f83-8181-8450-f9e3f3879d4c",
    "breakdown": {
-    "Immunity": 8,
+    "Immunity": 14,
     "Reward": 7,
     "Advantages": 2,
     "Shots": 1,
-    "Survival": 12
+    "Survival": 15,
+    "Endgame": 8
    },
    "tribe1": "Savu",
    "tribeCur": "Tovuto"
@@ -130,16 +131,17 @@ window.SURVIVOR51 = {
     "Dina",
     "Tovuto"
    ],
-   "status": "In Game",
+   "status": "Winner",
    "elimType": "",
-   "points": 46,
+   "points": 67,
    "id": "3e6db8f4-3f83-8104-a839-f0fd0a9f1891",
    "breakdown": {
-    "Immunity": 18,
-    "Reward": 9,
+    "Immunity": 20,
+    "Reward": 13,
     "Advantages": 5,
-    "Survival": 12,
-    "Journeys": 2
+    "Survival": 15,
+    "Journeys": 2,
+    "Endgame": 12
    },
    "tribe1": "Savu",
    "tribeCur": "Tovuto"
@@ -209,16 +211,17 @@ window.SURVIVOR51 = {
     "Savu",
     "Tovuto"
    ],
-   "status": "In Game",
+   "status": "Runner Up",
    "elimType": "",
-   "points": 23,
+   "points": 42,
    "id": "3e6db8f4-3f83-81fd-bdef-ecda1c1a5a8d",
    "breakdown": {
     "Immunity": 2,
-    "Reward": 6,
+    "Reward": 8,
     "Idols": 1,
     "Advantages": 2,
-    "Survival": 12
+    "Survival": 15,
+    "Endgame": 14
    },
    "tribe1": "Toka",
    "tribeCur": "Tovuto"
@@ -229,14 +232,14 @@ window.SURVIVOR51 = {
     "Toka",
     "Tovuto"
    ],
-   "status": "In Game",
-   "elimType": "",
-   "points": 40,
+   "status": "Jury",
+   "elimType": "Voted Out",
+   "points": 45,
    "id": "3e6db8f4-3f83-8106-a5ed-f2dde1aa9fb0",
    "breakdown": {
-    "Immunity": 18,
-    "Reward": 10,
-    "Survival": 12
+    "Immunity": 20,
+    "Reward": 12,
+    "Survival": 13
    },
    "tribe1": "Toka",
    "tribeCur": "Tovuto"
@@ -247,8 +250,8 @@ window.SURVIVOR51 = {
     "Toka",
     "Tovuto"
    ],
-   "status": "In Game",
-   "elimType": "",
+   "status": "Jury",
+   "elimType": "Voted Out",
    "points": 28,
    "id": "3e6db8f4-3f83-81ff-b290-f7b530a85786",
    "breakdown": {
@@ -286,16 +289,17 @@ window.SURVIVOR51 = {
     "Savu",
     "Tovuto"
    ],
-   "status": "In Game",
-   "elimType": "",
-   "points": 34,
+   "status": "Jury",
+   "elimType": "Fire Making",
+   "points": 46,
    "id": "3e6db8f4-3f83-8190-b95d-fb493d42ab61",
    "breakdown": {
     "Immunity": 2,
-    "Reward": 6,
+    "Reward": 12,
     "Idols": 11,
     "Advantages": 3,
-    "Survival": 12
+    "Survival": 14,
+    "Endgame": 4
    },
    "tribe1": "Toka",
    "tribeCur": "Tovuto"
@@ -657,6 +661,151 @@ window.SURVIVOR51 = {
  ],
  "events": [
   {
+   "num": "E13I",
+   "type": "Runner-Up",
+   "points": 8,
+   "players": [
+    "Eric Macksoud",
+    "Devin Way"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E13H",
+   "type": "Winner",
+   "points": 12,
+   "players": [
+    "Sharonda Cox"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E13G",
+   "type": "Wins Fire",
+   "points": 6,
+   "players": [
+    "Devin Way"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E13F",
+   "type": "Fourth",
+   "points": 4,
+   "players": [
+    "Angelica \u201cJelly\u201d Loblack"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E13E",
+   "type": "Survives Episode",
+   "points": 1,
+   "players": [
+    "Sharonda Cox",
+    "Devin Way",
+    "Eric Macksoud"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E13D",
+   "type": "Survives Episode",
+   "points": 1,
+   "players": [
+    "Sharonda Cox",
+    "Devin Way",
+    "Eric Macksoud",
+    "Angelica \u201cJelly\u201d Loblack"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E13C",
+   "type": "First Individual Immunity",
+   "points": 6,
+   "players": [
+    "Eric Macksoud"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E13B",
+   "type": "Third Individual Immunity",
+   "points": 2,
+   "players": [
+    "Sharonda Cox"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E13A",
+   "type": "Individual Reward",
+   "points": 2,
+   "players": [
+    "Sharonda Cox",
+    "Angelica \u201cJelly\u201d Loblack"
+   ],
+   "episode": [
+    "43adb8f4-3f83-81b4-bf86-e26b30dfeced"
+   ]
+  },
+  {
+   "num": "E12C",
+   "type": "Survives Episode",
+   "points": 1,
+   "players": [
+    "Sharonda Cox",
+    "Devin Way",
+    "Eric Macksoud",
+    "Angelica \u201cJelly\u201d Loblack",
+    "Mike Pinsky"
+   ],
+   "episode": [
+    "43adb8f4-3f83-8179-bbc0-df51b6905579"
+   ]
+  },
+  {
+   "num": "E12B",
+   "type": "Third Individual Immunity",
+   "points": 2,
+   "players": [
+    "Mike Pinsky"
+   ],
+   "episode": [
+    "43adb8f4-3f83-8179-bbc0-df51b6905579"
+   ]
+  },
+  {
+   "num": "E12A",
+   "type": "Individual Reward",
+   "points": 2,
+   "players": [
+    "Angelica \u201cJelly\u201d Loblack",
+    "Mike Pinsky",
+    "Sharonda Cox"
+   ],
+   "episode": [
+    "43adb8f4-3f83-8179-bbc0-df51b6905579"
+   ]
+  },
+  {
    "num": "E11H",
    "type": "Successful Advantage",
    "points": 3,
@@ -743,7 +892,9 @@ window.SURVIVOR51 = {
    "type": "Individual Reward",
    "points": 2,
    "players": [
-    "Sharonda Cox"
+    "Sharonda Cox",
+    "Devin Way",
+    "Angelica \u201cJelly\u201d Loblack"
    ],
    "episode": [
     "430db8f4-3f83-8187-ac60-e555e07dc867"
@@ -2179,7 +2330,9 @@ window.SURVIVOR51 = {
     "Sharonda Cox"
    ],
    "rewardWinners": [
-    "Sharonda Cox"
+    "Sharonda Cox",
+    "Devin Way",
+    "Angelica \u201cJelly\u201d Loblack"
    ],
    "immunityTribes": [
     "Dina",
@@ -2187,7 +2340,6 @@ window.SURVIVOR51 = {
     "Tovuto"
    ],
    "rewardTribes": [
-    "Dina",
     "Savu",
     "Tovuto"
    ],
@@ -2202,6 +2354,88 @@ window.SURVIVOR51 = {
    ],
    "id": "430db8f4-3f83-8187-ac60-e555e07dc867",
    "events": 8
+  },
+  {
+   "title": "Episode 12",
+   "num": 12,
+   "epTitle": "My Time Is Up",
+   "air": "2026-12-09",
+   "elim": "Voted Out",
+   "voteCount": "4-2",
+   "immunityType": "Individual",
+   "recapStatus": "Drafted",
+   "recap": "Episode 12, My Time Is Up, covered Days 21 through 23 and sent the seventh juror to the bench.\n\nThe final six returned from Tribal Council on night 21. Devin Way was furious. Sharonda Cox had used the Safety Without Choice advantage to send him back to camp before the vote, which cost him his vote, and Jelly Loblack had used his extra vote without asking. He told them both that they had taken his game away. Jelly said the extra vote had been a contingency in case Cristian Chavez played his idol. Devin told the group he felt lost in the Helicopter Alliance. Sharonda and Jelly reminded him that he had been the first to look at leaving, and Jelly said she wanted her game separate from his.\n\nOn day 22 Eric Macksoud broke down on the beach. He said he felt like a loser, had no one to talk to, and wished someone from home were there. Tree Mail arrived with the word attachment and a hint about higher stakes. Mike Pinsky read it as the loved ones visit and made a bouquet out of jungle flowers for his wife.\n\nLoved ones walked out before the reward challenge. Mike's wife Becky, Jelly's father John on his birthday, Thien An Nguyen's father Chi, Sharonda's sister Brittany, Devin's mother Leeann, and Eric's fiancee Gina. The challenge was a rope course through sand pits. Jelly edged out Thien An at the finish and won an afternoon and a Mexican lunch for herself and two guests.\n\nShe chose Mike, who she had promised, and Sharonda, who had shared her rewards all season. Devin had asked for the spot so he could spend time with his mother. Jelly did not pick him, and Devin, Thien An, and Eric went back to camp without their families.\n\nAt lunch Mike told his wife he was the odd man out and the other three were the threats to win. She told him to go into beast mode. At camp Devin told Thien An and Eric to go destroy the others. He settled on Mike as his target, then told Jelly and Sharonda the plan and they agreed to it.\n\nThe immunity challenge was a balance beam with a pole to stack balls. Mike and Thien An were the last two standing. Thien An could not place the final ball and Mike won his third individual immunity of the season on his 33rd birthday. With Mike safe, Devin switched his target to Eric. Sharonda said she did not like it, and at one point asked why they could not just have strategic votes and be adults.\n\nAt Tribal Council Devin said Jelly, Sharonda, and Mike were on top and he was on the bottom. He said the vote was about him and about building a resume for the jury. Jelly told him he was pandering to the jury and called his speech performative. Sharonda told him that was not how alliances work. Before the vote, Jelly pulled Sharonda aside to talk. The plan they came back with was Thien An.\n\nThien An went home 4-2. Sharonda, Jelly, Mike, and Eric voted for her. Devin and Thien An voted for Eric. Thien An became the seventh juror. Devin had wanted the round to be his move, and it ended with him on the outside of the alliance.",
+   "points": 5,
+   "votedOff": [
+    "An \u201cThien An\u201d Nguyen"
+   ],
+   "immunityWinners": [
+    "Mike Pinsky"
+   ],
+   "rewardWinners": [
+    "Angelica \u201cJelly\u201d Loblack",
+    "Mike Pinsky",
+    "Sharonda Cox"
+   ],
+   "immunityTribes": [
+    "Toka",
+    "Tovuto"
+   ],
+   "rewardTribes": [
+    "Tovuto"
+   ],
+   "tribalCouncil": [
+    "Sharonda Cox",
+    "Devin Way",
+    "Eric Macksoud",
+    "Angelica \u201cJelly\u201d Loblack",
+    "Mike Pinsky",
+    "An \u201cThien An\u201d Nguyen"
+   ],
+   "id": "43adb8f4-3f83-8179-bbc0-df51b6905579",
+   "events": 3
+  },
+  {
+   "title": "Episode 13",
+   "num": 13,
+   "epTitle": "Heavy is the Head That Wears the Crown",
+   "air": "2026-12-16",
+   "elim": "Fire Making",
+   "voteCount": "4-1 (Mike), then fire making (Jelly)",
+   "immunityType": "Individual",
+   "recapStatus": "Drafted",
+   "recap": "Episode 13, Heavy is the Head That Wears the Crown, covered Days 23 through 26 and ended with the season's winner crowned.\n\nThe final five came back to camp on night 23. Sharonda was still angry with Devin about the way he had spoken at the previous Tribal Council. Devin went off alone. Jelly was upset about her friendship with him, and Eric was happy to see cracks in the Helicopter Alliance. On day 24 Devin and Sharonda talked it through and Devin said the two of them meant a lot to him. Devin and Jelly also made up, with both saying they needed each other to get to the end.\n\nJeff Probst announced that the first immunity challenge would also come with a reward. Eric guessed the menu before Jeff could announce it: steak, mashed potatoes, cheesecake, and wine. The challenge started with the players on poles in the water, filling a chute with water, then moved to a shore station where they had to roll balls through a snake maze. Sharonda came from behind to win her third individual immunity of the season. She chose Jelly as her reward guest.\n\nAt the dinner Sharonda and Jelly talked about being two Black women at the end of the game. They agreed that Mike Pinsky and Eric Macksoud were the next two names.\n\nBack at camp Mike made his pitch. He said this had been his dream for years and that it would break his heart to go out now. Sharonda replied that the real heartbreak would be if he won the next immunity and she ended up in a fire-making challenge. Eric argued that Mike was the bigger challenge threat and that he was good at fire.\n\nAt Tribal Council Eric said he was there to play the game, then called himself the goat of the season. Mike said he was not good at making fire and that the jury was not on his side. Jelly said she trusted everyone left except Eric. Mike was voted out 4-1. Sharonda, Devin, Eric, and Jelly voted for him, and Mike voted for Eric. Mike became the eighth juror.\n\nThe final four immunity challenge was an obstacle course with a teeter tunnel, a rope ladder, and a whale puzzle at the end. Eric won his first individual immunity of the season. As the winner of the final immunity, he had to give additional immunity to one other player and send the remaining two to a fire-making challenge. Sharonda made her case to him. Eric kept his own immunity, gave the extra immunity to Sharonda, and sent Jelly and Devin to make fire.\n\nThe fire-making challenge lasted an hour and 38 minutes before both players ran out of wood. They started over with fresh materials. Devin's rope burned through first, and Jelly became the ninth juror.\n\nOn day 26 the final three ate breakfast on the boat where the season began and then went to the Final Tribal Council. The jurors asked about each player's game and about the moments they felt fearless. Devin talked about weaponized honesty and told the jury about the Helicopter Alliance. Eric talked about close bonds and said he had played up being a goat. Sharonda described her undercover game and how she had let people underestimate her.\n\nThe jury voted 9-0-0 for Sharonda Cox. She was the first woman and the first person of color to play a perfect game, with no votes cast against her all season and every juror voting for her. Eric Macksoud and Devin Way were co-runners-up.",
+   "points": 42,
+   "votedOff": [
+    "Mike Pinsky",
+    "Angelica \u201cJelly\u201d Loblack"
+   ],
+   "immunityWinners": [
+    "Sharonda Cox",
+    "Eric Macksoud"
+   ],
+   "rewardWinners": [
+    "Sharonda Cox",
+    "Angelica \u201cJelly\u201d Loblack"
+   ],
+   "immunityTribes": [
+    "Dina",
+    "Savu",
+    "Tovuto"
+   ],
+   "rewardTribes": [
+    "Savu",
+    "Tovuto"
+   ],
+   "tribalCouncil": [
+    "Sharonda Cox",
+    "Devin Way",
+    "Eric Macksoud",
+    "Angelica \u201cJelly\u201d Loblack",
+    "Mike Pinsky"
+   ],
+   "id": "43adb8f4-3f83-81b4-bf86-e26b30dfeced",
+   "events": 9
   }
  ],
  "viewers": [
@@ -2214,7 +2448,18 @@ window.SURVIVOR51 = {
     "Patt Cannaday",
     "Angelica \u201cJelly\u201d Loblack"
    ],
-   "total": 149
+   "total": 187
+  },
+  {
+   "name": "Andrew",
+   "picks": [
+    "Ori Jean-Charles",
+    "Brady Booker",
+    "Eric Macksoud",
+    "Alexis Levine",
+    "Devin Way"
+   ],
+   "total": 132
   },
   {
    "name": "Anne-Marie",
@@ -2226,17 +2471,6 @@ window.SURVIVOR51 = {
     "Ana Sani"
    ],
    "total": 129
-  },
-  {
-   "name": "Andrew",
-   "picks": [
-    "Ori Jean-Charles",
-    "Brady Booker",
-    "Eric Macksoud",
-    "Alexis Levine",
-    "Devin Way"
-   ],
-   "total": 96
   },
   {
    "name": "Stacy",
@@ -2270,13 +2504,13 @@ window.SURVIVOR51 = {
  ],
  "tribeTotals": {
   "Savu": 45,
-  "Tovuto": 406,
+  "Tovuto": 480,
   "Dina": 13,
   "Toka": 8
  },
  "startTotals": {
-  "Savu": 224,
-  "Toka": 248
+  "Savu": 262,
+  "Toka": 284
  },
  "scale": [
   {
@@ -2387,7 +2621,7 @@ window.SURVIVOR51 = {
   {
    "cat": "Endgame",
    "name": "Wins Fire",
-   "pts": 4
+   "pts": 6
   }
  ]
 };
